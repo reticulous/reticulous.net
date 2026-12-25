@@ -30,6 +30,8 @@ GitHub organisation.
 - **`spangap/hw-waveshare-28b`** — Waveshare ESP32-S3-Touch-LCD-2.8B: a 2.8"
   480×640 RGB touch panel with an IMU, a battery-backed RTC and microSD. No
   radio beyond the SoC's own WiFi/BLE.
+- **`spangap/hw-seeed-l2pro`** — Seeed Wio Tracker L2 Pro: LoRa (SX1262),
+  3.2" 320×240 touch screen, GNSS, audio codec.
 - **`spangap/hw-nibble-zero`** — Retia Nibble Zero: ESP32-S3-Zero + LoRa
   (SX1262), Flipper Zero add-on (headless).
 - **`spangap/hw-xiao-esp32s3-sx1262`** — Seeed XIAO ESP32S3 + Wio-SX1262:
@@ -58,7 +60,7 @@ GitHub organisation.
 - **`iface-auto`** — zero-config AutoInterface over the local WiFi LAN,
   wire-compatible with upstream Reticulum's `AutoInterface`.
 - **`lxmf`** — the LXMF messaging mailbox: sends and receives signed messages,
-  holds up to four identities, pays and enforces proof-of-work stamps, and
+  holds up to ten identities, pays and enforces proof-of-work stamps, and
   interoperates wire-for-wire with Sideband, NomadNet and MeshChat.
 - **`nomad`** — a Nomad Network "text web" client for browsing Micron pages and
   files hosted on `nomadnetwork.node` destinations over Reticulum Links.
