@@ -34,6 +34,8 @@ GitHub organisation.
   3.2" 320×240 touch screen, GNSS, audio codec.
 - **`spangap/hw-nibble-zero`** — Retia Nibble Zero: ESP32-S3-Zero + LoRa
   (SX1262), Flipper Zero add-on (headless).
+- **`spangap/hw-newsheen-puck`** — Retia Newsheen puck, the driver board of
+  the Newsheen cat lamp: LoRa (SX1262), eight-LED lamp, user button (headless).
 - **`spangap/hw-xiao-esp32s3-sx1262`** — Seeed XIAO ESP32S3 + Wio-SX1262:
   thumb-sized LoRa (SX1262) kit (headless).
 - **`spangap/hw-lilygo-t3s3-sx1262`** — LilyGo T3-S3 (LoRa32): SX1262 + microSD
